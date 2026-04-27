@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RM Lab | Research on Mechatronics & Robotics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .hero-gradient {
+            background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), 
+                        url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans">
+
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-blue-900 flex items-center justify-center rounded-lg">
+                    <span class="text-white font-bold text-xl">RM</span>
+                </div>
+                <span class="text-2xl font-bold tracking-tight text-blue-900 uppercase">Lab</span>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="#home" class="hover:text-blue-900 transition">Trang chủ</a>
+                <a href="#research" class="hover:text-blue-900 transition">Nghiên cứu</a>
+                <a href="#projects" class="hover:text-blue-900 transition">Dự án</a>
+                <a href="#team" class="hover:text-blue-900 transition">Thành viên</a>
+                <a href="#contact" class="hover:text-blue-900 transition">Liên hệ</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-gradient h-screen flex items-center justify-center text-center text-white pt-16">
+        <div class="max-w-4xl px-6">
+            <h1 class="text-5xl md:text-6xl font-extrabold mb-6"> Robocon và Tự động hóa</h1>
+            <p class="text-xl text-slate-300 mb-10">Nghiên cứu và phát triển các giải pháp cơ điện tử thông minh cho tương lai.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#projects" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-semibold transition">Xem Dự án</a>
+                <a href="#research" class="border border-white hover:bg-white hover:text-slate-900 px-8 py-3 rounded-full font-semibold transition">Lĩnh vực Nghiên cứu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" class="py-24 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-4 uppercase tracking-wide">Lĩnh vực Nghiên cứu</h2>
+            <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 transition">
+                <i class="fa-solid fa-microchip text-4xl text-blue-600 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Hệ thống nhúng & IoT</h3>
+                <p class="text-slate-600 text-sm">Phát triển trên nền tảng STM32, ESP32 cho các ứng dụng xử lý tốc độ cao và kết nối vạn vật.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 transition">
+                <i class="fa-solid fa-robot text-4xl text-blue-600 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Điều khiển Robot</h3>
+                <h3 class="text-xl font-bold mb-3 italic text-blue-900/50 text-sm">Intelligent Control</h3>
+                <p class="text-slate-600 text-sm">Thuật toán điều khiển thông minh, lập trình quỹ đạo và tối ưu hóa chuyển động.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 transition">
+                <i class="fa-solid fa-plane-up text-4xl text-blue-600 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Drone & UAV</h3>
+                <p class="text-slate-600 text-sm">Thiết kế và chế tạo các thiết bị bay không người lái phục vụ cứu hộ và khảo sát địa hình.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md border border-slate-100 transition">
+                <i class="fa-solid fa-industry text-4xl text-blue-600 mb-6"></i>
+                <h3 class="text-xl font-bold mb-3">Tự động hóa</h3>
+                <p class="text-slate-600 text-sm">Giải pháp công nghiệp với S7-1200 và TIA Portal, tích hợp hệ thống SCADA/HMI chuyên sâu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4 uppercase tracking-wide">Dự án tiêu biểu</h2>
+                <div class="w-20 h-1 bg-blue-500 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="group overflow-hidden rounded-xl bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&q=80&w=800" alt="Drone" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Drone Cứu Hộ Lũ Lụt</h4>
+                        <p class="text-slate-400 text-sm">Hệ thống UAV tự hành hỗ trợ tìm kiếm và vận chuyển nhu yếu phẩm tại các vùng thiên tai Việt Nam.</p>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-xl bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&fit=crop&q=80&w=800" alt="SCARA" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Phân loại Sản phẩm</h4>
+                        <p class="text-slate-400 text-sm">Cánh tay robot SCARA tích hợp Computer Vision để phân loại linh kiện chính xác cao.</p>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-xl bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1631553127989-5f6c9bb22d98?auto=format&fit=crop&q=80&w=800" alt="3D Print" class="w-full h-48 object-cover group-hover:scale-105 transition duration-500">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Robot 3D Printing</h4>
+                        <p class="text-slate-400 text-sm">Nâng cấp Firmware Klipper và tối ưu hóa hệ cơ khí cho máy in 3D khổ lớn Elegoo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="py-24 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-blue-900 mb-4 uppercase tracking-wide">Đội ngũ Nghiên cứu</h2>
+            <div class="w-20 h-1 bg-blue-600 mx-auto"></div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-12">
+            <div class="text-center">
+                <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 overflow-hidden border-4 border-white shadow-lg">
+                    <img src="https://ui-avatars.com/api/?name=Giang+Nguyen&background=0e1e40&color=fff" alt="Member">
+                </div>
+                <h5 class="text-lg font-bold">Nguyễn Trường Giang</h5>
+                <p class="text-blue-600 text-sm uppercase">Lead Researcher</p>
+            </div>
+            <div class="text-center">
+                <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 overflow-hidden border-4 border-white shadow-lg">
+                    <img src="https://ui-avatars.com/api/?name=Tung+Le&background=0e1e40&color=fff" alt="Member">
+                </div>
+                <h5 class="text-lg font-bold">Tùng Lê</h5>
+                <p class="text-blue-600 text-sm uppercase">Collaborator</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-100">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold text-blue-900 mb-6 uppercase">Liên hệ với chúng tôi</h2>
+                    <p class="text-slate-600 mb-8">Chúng tôi luôn sẵn sàng hợp tác trong các dự án nghiên cứu và phát triển công nghệ mới.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4">
+                            <i class="fa-solid fa-location-dot text-blue-600"></i>
+                            <span>Phòng Lab RM, Khoa Cơ khí - Cơ điện tử, Đại Học Phenikaa, Hà Nội</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fa-solid fa-envelope text-blue-600"></i>
+                            <span>contact@rmlab.edu.vn</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="bg-white p-8 rounded-xl shadow-sm space-y-4">
+                    <input type="text" placeholder="Họ và tên" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                    <input type="email" placeholder="Email" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 transition">
+                    <textarea placeholder="Tin nhắn của bạn" rows="4" class="w-full px-4 py-3 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600 transition"></textarea>
+                    <button class="w-full bg-blue-900 text-white py-3 rounded-lg font-bold hover:bg-blue-800 transition">Gửi thông tin</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-blue-900 text-slate-400 py-10 text-center border-t border-blue-800">
+        <div class="container mx-auto px-6">
+            <p>&copy; 2026 RM Lab - Research on Mechatronics & Robotics. All rights reserved.</p>
+            <p class="text-xs mt-2 uppercase tracking-widest">Designed for Innovation</p>
+        </div>
+    </footer>
+
+</body>
+</html>
